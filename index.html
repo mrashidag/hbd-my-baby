@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="hearts"></div>
+
+<div class="bg-glow glow1"></div>
+<div class="bg-glow glow2"></div>
+
+<!-- MUSIC -->
+
+<audio id="bgMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<div id="musicBtn" class="music-player">
+    🎵
+</div>
+
+<!-- INTRO -->
+
+<section id="intro">
+
+    <div class="intro-content">
+
+        <h1>
+            Happy Birthday
+        </h1>
+
+        <h2>
+            Fadia Keisya Maharani ❤️
+        </h2>
+
+        <div class="gift-container">
+
+            <img
+                src="assets/gift.png"
+                class="gift-box"
+                id="giftBox">
+
+            <button id="openGiftBtn">
+                Open Your Gift 🎁
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LETTER -->
+
+<section id="letterSection" class="hidden-section">
+
+    <div class="glass card">
+
+        <h2>💌 Dear My Baby Fadia Keisya Maharani,</h2>
+
+        <p id="typingText"></p>
+
+    </div>
+
+</section>
+
+<!-- MEMORIES -->
+
+<section id="memorySection">
+
+    <h2 class="section-title">
+        Pretty Baby Gallery 📸
+    </h2>
+
+    <div class="gallery">
+
+        <div class="polaroid">
+            <img src="assets/photo1.jpeg">
+            <span>Baby Kondangan ❤️</span>
+        </div>
+
+        <div class="polaroid">
+            <img src="assets/photo2.jpeg">
+            <span>Baby looks so pretty in blue 💙</span>
+        </div>
+
+        <div class="polaroid">
+            <img src="assets/photo3.jpeg">
+            <span>Masyaallah so pretty ❤️</span>
+        </div>
+
+        <div class="polaroid">
+            <img src="assets/photo4.jpeg">
+            <span>BABY CANTIK SEKALI SAYAANG 💖</span>
+        </div>
+
+        <div class="polaroid">
+            <img src="assets/photo5.jpeg">
+            <span>INI DIA MAKMUM KESAYANGAN AKUUU 🥰</span>
+        </div>
+
+        <div class="polaroid">
+            <img src="assets/photo6.jpeg">
+            <span>Another baby in bluee 💙</span>
+        </div>
+
+        <div class="polaroid">
+            <img src="assets/photo7.jpeg">
+            <span>Cutie Pie 😍</span>
+        </div>
+
+        <div class="polaroid">
+            <img src="assets/photo8.jpeg">
+            <span>EXERCISE TIMEE 🏃‍♀️️️️️🏃‍♀️️️️️🏃‍♀️️️️️</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY -->
+
+<section id="reasonSection">
+
+    <h2 class="section-title">
+        Why You're Special ❤️
+    </h2>
+
+    <div class="reason-grid">
+
+        <div class="glass reason">
+            😊 Senyummu selalu membuat hariku lebih baik.
+        </div>
+
+        <div class="glass reason">
+            🌸 Baby selalu hadir saat dibutuhkan.
+        </div>
+
+        <div class="glass reason">
+            ❤️ Baby membuat hidupku lebih berwarna.
+        </div>
+
+        <div class="glass reason">
+            ✨ Aku selalu nyaman bersama baby sayang.
+        </div>
+
+        <div class="glass reason">
+            🙏 Baby selalu sabar saat menghadapi tingkah konyolku.
+        </div>
+
+        <div class="glass reason">
+            💖 Baby adalah seseorang yang sangat berarti dalam hidupku.
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WISH -->
+
+<section id="wishSection">
+
+    <div class="glass card">
+
+        <h2>
+            Birthday Wish 🎂
+        </h2>
+
+        <p>
+
+            Semoga di usia yang baru ini,
+            semua impian dan harapan baby bisa tercapai,
+            selalu diberikan kesehatan,
+            kebahagiaan, dan ketenangan dalam setiap langkah.
+
+            Dan semoga aku masih bisa menjadi seseorang
+            yang selalu ada untuk menemani baby,
+            mendengarkan cerita baby,
+            dan membuat lebih banyak kenangan indah bersama.
+
+            I love you more than words can describe ❤️
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FINAL -->
+
+<section id="finalSection">
+
+    <div class="glass card final-card">
+
+        <h2>
+            I Love You So Much, Baby Sayang❤️
+        </h2>
+
+        <p>
+
+            Once again happy birthday,
+            and thank you for existing and make my life better and so much happier!! 
+            💖
+        </p>
+
+        <button id="surpriseBtn">
+            Final Surprise 💖
+        </button>
+
+    </div>
+
+</section>
+<!-- FINAL SURPRISE MODAL -->
+
+<div id="surpriseModal" class="modal">
+
+    <div class="modal-content glass">
+
+        <span class="close-modal">&times;</span>
+
+        <h2>💌 A Message For My Baby</h2>
+
+        <p id="customMessage">
+
+            Final Surprise bakalan muncul nanti malam ya sayang, jadi jangan tidur cepet dulu malam ini, aku sudah menyiapkan sesuatu yang spesial banget untuk baby 😁😁. Aku harap baby suka dengan surprisenya yang mungkin nggak seberapa tapi aku mempersiapkannya dengan penuh cinta dan harapan agar bisa membuat baby extra bahagia. Jadi, tunggu nanti malam ya sayang!! Aku sayang banget sama baby ❤️
+
+        </p>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
